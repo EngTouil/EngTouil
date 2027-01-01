@@ -29,7 +29,7 @@
 | --- | --- |
 | Web security | Secured a live business website: enforced HTTPS (HSTS), DNSSEC, DMARC and two-factor authentication on 5 services |
 | Networking | Cisco Packet Tracer labs: inter-LAN routing, subnetting, DHCP servers and securing routers |
-| Network tools | IPv4/IPv6 subnet calculator in Python with VLSM, built with the help of AI and checked by 56 automated tests |
+| Network tools | [subnet-calc](https://github.com/EngTouil/subnet-calc): IPv4/IPv6 subnet calculator in Python with VLSM, built with the help of AI and checked by 56 automated tests |
 | Databases | Internship management app in C# and SQL Server, made in a team of 2 |
 
 ### Skills
