@@ -20,7 +20,6 @@
 - First year of the engineering cycle at **ISGA Fès** (Ingénierie des Systèmes Informatiques), graduating in 2029
 - **Goal:** work in cybersecurity, starting with solid networking and systems skills
 - **Next step:** Cisco CCNA, planned for 2027
-- **Looking for:** a 2 to 3 month internship in systems and networks, from July 2027 (Fès, Rabat or Meknès)
 - **Languages:** Arabic, English, French
 
 ### Hands-on work
